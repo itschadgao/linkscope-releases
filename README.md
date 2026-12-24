@@ -26,4 +26,4 @@ MCP 随软件自动启用。在「设置 → MCP 接入」复制通用配置，�
 | `LinkScope-update.json` | 程序自动读取的更新清单 |
 | `LinkScope-update.json.sig` | 清单的 Ed25519 分离签名 |
 
-本仓库只用于发布。GitHub 自动生成的 Source code 压缩包仅对应本仓库里的说明文件。安装包保留第三方许可及独立 S7CommPlusDriver 库的配套源码。LinkScope 开发工程不在本仓库中。
+本仓库只用于发布。GitHub 自动生成的 Source code 压缩包仅对应本仓库里的说明文件。安装包保留第三方许可及独立 S7CommPlusDriver 库的配套源码。LinkScope 的源码在 [linkscope](https://github.com/itschadgao/linkscope) 仓库，以 MIT 许可证开源。
